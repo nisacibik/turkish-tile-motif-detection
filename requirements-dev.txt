@@ -1,0 +1,4 @@
+Pillow>=10,<14
+PyYAML>=6.0.1,<7
+pytest>=8,<10
+ruff>=0.14,<1
